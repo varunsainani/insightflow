@@ -1,0 +1,70 @@
+{
+  "app": {
+    "title": "InsightFlow",
+    "tagline": "Upload a spreadsheet, get an instant analytics dashboard and a PDF report."
+  },
+  "nav": {
+    "toggleTheme": "Toggle theme",
+    "language": "Language"
+  },
+  "empty": {
+    "title": "Turn a spreadsheet into a dashboard",
+    "desc": "Upload a CSV or Excel file with your sales, orders or customers, and InsightFlow builds the charts, KPIs and a downloadable report for you.",
+    "sample": "Load sample dataset",
+    "or": "or"
+  },
+  "upload": {
+    "drop": "Drop your CSV or Excel file here",
+    "browse": "Browse files",
+    "analyzing": "Analyzing your data...",
+    "error": "Could not read the file. Check that it is a valid CSV or Excel file.",
+    "max": "CSV or Excel, up to 4 MB"
+  },
+  "controls": {
+    "metric": "Measure",
+    "date": "Date",
+    "groupBy": "Group by",
+    "category": "Category",
+    "from": "From",
+    "to": "To",
+    "all": "All",
+    "reset": "Reset",
+    "download": "Download PDF",
+    "preparing": "Preparing...",
+    "none": "None"
+  },
+  "kpi": {
+    "total": "Total",
+    "average": "Average",
+    "records": "Records",
+    "unique": "Unique",
+    "growth": "MoM growth",
+    "bestPeriod": "Best period"
+  },
+  "charts": {
+    "trend": "Trend over time",
+    "breakdown": "Breakdown by {dim}",
+    "share": "Share of total",
+    "count": "Records by {dim}",
+    "noDate": "No date column detected in this dataset.",
+    "noDimension": "No category column detected in this dataset."
+  },
+  "table": {
+    "title": "Data preview"
+  },
+  "datasets": {
+    "title": "Saved datasets",
+    "records": "{count, number} records",
+    "sample": "Sample",
+    "upload": "Upload",
+    "new": "New dataset",
+    "delete": "Delete",
+    "confirm": "Delete this dataset?",
+    "empty": "No datasets yet.",
+    "truncated": "Large file: showing the first {n, number} rows."
+  },
+  "footer": {
+    "tagline": "Upload a spreadsheet, get instant analytics.",
+    "rights": "All rights reserved."
+  }
+}

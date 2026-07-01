@@ -1,0 +1,67 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f6f7fb;
+  --card: #ffffff;
+  --border: #e6e8ef;
+  --ink: #1e293b;
+  --muted: #64748b;
+}
+
+.dark {
+  --bg: #0b1020;
+  --card: #131a2e;
+  --border: #263048;
+  --ink: #e8ecf6;
+  --muted: #94a3b8;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-sans), system-ui, sans-serif;
+}
+
+@layer components {
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 1rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+  }
+  .muted { color: var(--muted); }
+  .field {
+    background: var(--card);
+    border: 1px solid var(--border);
+    color: var(--ink);
+    border-radius: 0.6rem;
+    padding: 0.5rem 0.7rem;
+    font-size: 0.85rem;
+    outline: none;
+    width: 100%;
+  }
+  .field:focus { border-color: #818cf8; box-shadow: 0 0 0 3px rgba(129, 140, 248, 0.2); }
+  .btn {
+    display: inline-flex; align-items: center; gap: 0.5rem; justify-content: center;
+    border-radius: 0.6rem; padding: 0.55rem 0.9rem; font-size: 0.85rem; font-weight: 600;
+    transition: background 0.15s, opacity 0.15s; cursor: pointer;
+  }
+  .btn-primary { background: #4f46e5; color: #fff; }
+  .btn-primary:hover { background: #4338ca; }
+  .btn-primary:disabled { opacity: 0.6; cursor: not-allowed; }
+  .btn-ghost { background: transparent; border: 1px solid var(--border); color: var(--ink); }
+  .btn-ghost:hover { border-color: #818cf8; }
+}
+
+/* Recharts: inherit theme colors for axis text */
+.recharts-cartesian-axis-tick text { fill: var(--muted); font-size: 11px; }
+.recharts-default-tooltip {
+  background: var(--card) !important;
+  border: 1px solid var(--border) !important;
+  border-radius: 0.6rem !important;
+  color: var(--ink) !important;
+}

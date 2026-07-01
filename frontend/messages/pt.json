@@ -1,0 +1,70 @@
+{
+  "app": {
+    "title": "InsightFlow",
+    "tagline": "Envie uma planilha e receba um painel de analise e um relatorio em PDF na hora."
+  },
+  "nav": {
+    "toggleTheme": "Alternar tema",
+    "language": "Idioma"
+  },
+  "empty": {
+    "title": "Transforme uma planilha em um painel",
+    "desc": "Envie um arquivo CSV ou Excel com suas vendas, pedidos ou clientes e o InsightFlow cria os graficos, os KPIs e um relatorio para download para voce.",
+    "sample": "Carregar dados de exemplo",
+    "or": "ou"
+  },
+  "upload": {
+    "drop": "Solte seu arquivo CSV ou Excel aqui",
+    "browse": "Procurar arquivos",
+    "analyzing": "Analisando seus dados...",
+    "error": "Nao foi possivel ler o arquivo. Verifique se e um CSV ou Excel valido.",
+    "max": "CSV ou Excel, ate 4 MB"
+  },
+  "controls": {
+    "metric": "Medida",
+    "date": "Data",
+    "groupBy": "Agrupar por",
+    "category": "Categoria",
+    "from": "De",
+    "to": "Ate",
+    "all": "Todas",
+    "reset": "Redefinir",
+    "download": "Baixar PDF",
+    "preparing": "Preparando...",
+    "none": "Nenhum"
+  },
+  "kpi": {
+    "total": "Total",
+    "average": "Media",
+    "records": "Registros",
+    "unique": "Unicos",
+    "growth": "Crescimento mensal",
+    "bestPeriod": "Melhor periodo"
+  },
+  "charts": {
+    "trend": "Tendencia ao longo do tempo",
+    "breakdown": "Distribuicao por {dim}",
+    "share": "Participacao no total",
+    "count": "Registros por {dim}",
+    "noDate": "Nenhuma coluna de data detectada neste conjunto de dados.",
+    "noDimension": "Nenhuma coluna de categoria detectada neste conjunto de dados."
+  },
+  "table": {
+    "title": "Previa dos dados"
+  },
+  "datasets": {
+    "title": "Conjuntos salvos",
+    "records": "{count, number} registros",
+    "sample": "Exemplo",
+    "upload": "Enviado",
+    "new": "Novo conjunto",
+    "delete": "Excluir",
+    "confirm": "Excluir este conjunto de dados?",
+    "empty": "Ainda nao ha conjuntos de dados.",
+    "truncated": "Arquivo grande: mostrando as primeiras {n, number} linhas."
+  },
+  "footer": {
+    "tagline": "Envie uma planilha e receba analises na hora.",
+    "rights": "Todos os direitos reservados."
+  }
+}

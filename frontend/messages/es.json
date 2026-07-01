@@ -1,0 +1,70 @@
+{
+  "app": {
+    "title": "InsightFlow",
+    "tagline": "Sube una hoja de calculo y obten un panel de analisis y un informe en PDF al instante."
+  },
+  "nav": {
+    "toggleTheme": "Cambiar tema",
+    "language": "Idioma"
+  },
+  "empty": {
+    "title": "Convierte una hoja de calculo en un panel",
+    "desc": "Sube un archivo CSV o Excel con tus ventas, pedidos o clientes, e InsightFlow crea los graficos, los KPI y un informe descargable por ti.",
+    "sample": "Cargar datos de ejemplo",
+    "or": "o"
+  },
+  "upload": {
+    "drop": "Arrastra aqui tu archivo CSV o Excel",
+    "browse": "Buscar archivos",
+    "analyzing": "Analizando tus datos...",
+    "error": "No se pudo leer el archivo. Comprueba que sea un CSV o Excel valido.",
+    "max": "CSV o Excel, hasta 4 MB"
+  },
+  "controls": {
+    "metric": "Medida",
+    "date": "Fecha",
+    "groupBy": "Agrupar por",
+    "category": "Categoria",
+    "from": "Desde",
+    "to": "Hasta",
+    "all": "Todas",
+    "reset": "Restablecer",
+    "download": "Descargar PDF",
+    "preparing": "Preparando...",
+    "none": "Ninguno"
+  },
+  "kpi": {
+    "total": "Total",
+    "average": "Promedio",
+    "records": "Registros",
+    "unique": "Unicos",
+    "growth": "Crecimiento mensual",
+    "bestPeriod": "Mejor periodo"
+  },
+  "charts": {
+    "trend": "Tendencia en el tiempo",
+    "breakdown": "Desglose por {dim}",
+    "share": "Participacion del total",
+    "count": "Registros por {dim}",
+    "noDate": "No se detecto una columna de fecha en este conjunto de datos.",
+    "noDimension": "No se detecto una columna de categoria en este conjunto de datos."
+  },
+  "table": {
+    "title": "Vista previa de datos"
+  },
+  "datasets": {
+    "title": "Conjuntos guardados",
+    "records": "{count, number} registros",
+    "sample": "Ejemplo",
+    "upload": "Subido",
+    "new": "Nuevo conjunto",
+    "delete": "Eliminar",
+    "confirm": "Eliminar este conjunto de datos?",
+    "empty": "Aun no hay conjuntos de datos.",
+    "truncated": "Archivo grande: mostrando las primeras {n, number} filas."
+  },
+  "footer": {
+    "tagline": "Sube una hoja de calculo y obten analisis al instante.",
+    "rights": "Todos los derechos reservados."
+  }
+}

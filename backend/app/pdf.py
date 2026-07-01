@@ -99,7 +99,7 @@ def build_report(name: str, analysis: dict, meta: dict | None = None) -> bytes:
         title=f"InsightFlow report - {name}",
     )
     styles = getSampleStyleSheet()
-    h1 = ParagraphStyle("h1", parent=styles["Title"], textColor=BRAND_DARK, fontSize=26, spaceAfter=2, alignment=TA_LEFT)
+    h1 = ParagraphStyle("h1", parent=styles["Title"], textColor=BRAND_DARK, fontSize=26, leading=30, spaceAfter=6, alignment=TA_LEFT)
     sub = ParagraphStyle("sub", parent=styles["Normal"], textColor=MUTED, fontSize=10, spaceAfter=2)
     h2 = ParagraphStyle("h2", parent=styles["Heading2"], textColor=INK, fontSize=13, spaceBefore=14, spaceAfter=6)
     normal = ParagraphStyle("n", parent=styles["Normal"], textColor=INK, fontSize=9)
