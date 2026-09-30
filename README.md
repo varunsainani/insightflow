@@ -11,6 +11,8 @@ A one-click sample dataset shows the whole thing working instantly.
 
 Open the app and click **Load sample dataset**, or drop in your own spreadsheet.
 
+![InsightFlow](docs/hero.png)
+
 ## What it does
 
 - **Upload** a CSV or Excel file (drag and drop) up to 4 MB.
